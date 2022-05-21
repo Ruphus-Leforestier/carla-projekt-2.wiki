@@ -5,6 +5,8 @@ the detection of vehicles and pedestrians in synthetically created
 Images with the CARLA-Simulator (CUSANI) is a computer vision project that use synthetic images to identify vehicles and persons with 2D bounding box according to its generated annotation file.
 <br/>
 
+<img src="https://user-images.githubusercontent.com/46247273/169659741-ff79c2ad-8e1f-40e0-9514-b86d23568134.png"  alt="CUSANI Client" width="900"/>
+
 # Installation
 CUSANI __doesn't__ need any installation in order to be launched.
 
@@ -13,7 +15,7 @@ Some prerequisites for the use of the software have already been listed in the [
 Requirements to install the CARLA-simulator (or to run it without being installed) are given in [CARLA Installation](https://autodrive.readthedocs.io/en/latest/chapters/simulator/installation.html).
 <br/>
 
-> **Note**: Readers for theis documentation are required to be familiar with Python-programming and the Carla simulator
+> **Note**: Readers for this documentation are required to be familiar with Python-programming and the Carla simulator
 
 ### Software requirements ###
 The following requirements complete those software listed in the [README.md](https://github.com/Ruphus-Leforestier/carla-projekt-2).
@@ -79,12 +81,7 @@ Running the **_Carla_Client.py_** will spawn pedestrians and vehicles in the ser
 The Python-script **_Carla_Client.py_** uses custumized methods from the Python-script **_data_file_processing.py_** in order to generate a corresponding JSON-file for each images captured by the RGB-camera. This Python-script (**_data_file_processing.py_**) provides:
 - methods to draw 2D-bounding-box in a corresponding image using Carla-actor's coordinates (see [Python API reference](https://carla.readthedocs.io/en/latest/python_api/)).
 - color definition for each object class (green color for pedestrians and red vehicles)
--
-
- 
- Carla Client was configured with a default town. But this town can be changed in the code
- <img src="./img//Carla_Client.png" alt="Carla Client" width="550"/>
-
+- Carla Client was configured with a default town. But this town can be changed in the code
 - add vehicles and pedestrians <br />
 
 By default 50 walker and 50 vehicles are added
@@ -106,6 +103,4 @@ usr@example:~/Documents/carla-project-2$ python PythonAPI/examples/spawn_nc.py -
 - Images are taken by the vehicle after every __5 seconds__. <br />
   Use the __F__ key on the keyboard to take Images at a specific time.
 
-- After taking the images, the JSON-Files containing the position of each object (walker and vehicles) is automatically generated and saved in a directory by defaul
-![Carla_Client](https://user-images.githubusercontent.com/46247273/169659741-ff79c2ad-8e1f-40e0-9514-b86d23568134.png)
-t
+- After taking the images, the JSON-Files containing the position of each object (walker and vehicles) is automatically generated and saved in a directory by default.
